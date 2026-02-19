@@ -22,7 +22,7 @@ class CapeDynamicTest(CapeDynamicTestBase):
             {
                 "Route": None,
                 "Tags": ["win10", "x64"],
-                "Request Options": "",
+                "Request Options": "bp0=ep,depth=all,count=all",
                 "Custom Request Params": None,
             }
         )
